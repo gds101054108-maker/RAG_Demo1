@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Data
+data/chroma_db/
+data/*.zip
+data/*.pdf
+data/documents/*.pdf
+data/documents/*.docx
+
+# Logs
+*.log
+eval_log.txt
+
+# Evaluation results (large JSON files)
+evaluation_*.json
+excel_*.json
+paddleocr_response.json
+
+# OS
+.DS_Store
+Thumbs.db
